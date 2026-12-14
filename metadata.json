@@ -1,0 +1,6 @@
+{
+  "name": "Dijla Translate",
+  "description": "AI-powered translator for Iraqi Arabic, Kurdish Sorani, Kurdish Kurmanji, and Persian/Farsi with dialect-aware text, voice, and real-time speech-to-speech translation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
